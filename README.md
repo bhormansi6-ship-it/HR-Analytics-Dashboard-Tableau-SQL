@@ -1,41 +1,44 @@
-# 👥 HR Analytics Dashboard (Tableau & SQL)
-An interactive HR analytics dashboard built in Tableau, visualizing employee headcount, salary, working hours, leaves, job roles and locations to support data-driven workforce decisions.
+
+# 👥 HR Analytics Dashboard – Tableau & SQL
 
 ## 📌 Project Overview
-This project analyzes employee data stored in a MySQL database and presents key HR metrics through an interactive Tableau dashboard. It helps HR teams understand workforce distribution, salary expenses, leave patterns and working hours.
+This project analyzes employee data using SQL and Tableau to understand workforce trends and HR performance.
 
-## 📊 Key Metrics
-- Total Number of Employees
-- Total Employee Salary
-- Total Number of Leaves
-- Total Working Hours
+## 🎯 Project Objectives
+- Analyze employee distribution.
+- Understand salary trends.
+- Study working hours and employee leaves.
+- Identify useful HR insights.
 
-## 🔍 Analysis Dimensions
-- Job Category
-- Job Role
-- Job Location
-- Company Name
+## 🛠️ Tools & Technologies
+- MySQL
+- Tableau
+- SQL
+- Data Visualization
 
-## 📈 Visualizations Used
-- Pie Charts
-- Bar Chart
-- Line Charts
-- Circle / Scatter View
-- Text Tables (KPI cards)
+## 🧹 Data Preparation
+- Extracted and analyzed employee data using SQL.
+- Organized data for dashboard reporting.
+- Used SQL queries to summarize employee information.
 
-## 🛠️ Tools & Techniques
-- Tableau Desktop
-- MySQL (data source, SQL queries)
-- Calculated fields for KPIs
-- Interactive dashboard design
+## 📊 Key Performance Indicators
+- Total Employees
+- Average Salary
+- Working Hours
+- Employee Leaves
 
+## 📈 Dashboard Analysis
+- Employee distribution by location.
+- Salary analysis.
+- Working hours and leave patterns.
+- Job category analysis.
 
-## 📁 How to Use
-1. Download `HR-Dashboard.twb` from this repository.
-2. Open it in **Tableau Desktop** (or Tableau Public).
-3. Reconnect the data source (MySQL employee database) if prompted.
-4. Explore the dashboard.
+## 💡 Key Learnings
+- Practiced SQL queries and data analysis.
+- Created interactive Tableau visualizations.
+- Developed HR performance reports.
+- Improved analytical and reporting skills.
 
-## 👩‍💻 Author
-MANSI BHOR
-GitHub: [bhormansi6-ship-it](https://github.com/bhormansi6-ship-it)
+## 👩‍💻 Developed By
+Mansi Bhor
+
